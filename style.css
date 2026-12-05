@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header {
+    background-color: #123456;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+.hero {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+button {
+    background-color: #123456;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #2674b8;
+}
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+.service {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+.service h3 {
+    margin-bottom: 15px;
+    color: #123456;
+}
+
+/* Pied de page */
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
