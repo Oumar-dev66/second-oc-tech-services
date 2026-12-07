@@ -3,3 +3,14 @@ function afficherMessage() {
 }
 
 console.log("Site OC Tech Services chargé avec succès !");
+const formulaire = document.getElementById("contactForm");
+
+formulaire.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Merci ! Votre message a été pris en compte.");
+
+    formulaire.reset();
+
+});
